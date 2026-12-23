@@ -38,3 +38,6 @@ dist-ssr
 supabase/.temp/
 supabase/pull/
 
+
+# Local planning docs (not pushed for now)
+docs/
